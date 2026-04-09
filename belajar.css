@@ -1,0 +1,22 @@
+.jumbotron {
+    padding-top: 6rem;
+    background-color: #e2edff;
+}
+
+#projects {
+    background-color: #e2edff;
+}
+
+svg {
+    display: block;
+    margin-bottom: -1px;
+}
+
+footer {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+section {
+    padding-top: 5rem;
+}
